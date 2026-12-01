@@ -1,0 +1,20 @@
+NUTRI-O DELIVERY - CODIGO DO PROJETO
+====================================
+
+Como abrir:
+  De dois cliques em "Nutri-O Delivery.slnx".
+  O Visual Studio abre o WinForms e a API juntos.
+
+Pastas:
+  WinForms\     Sistema de gestao (clientes, produtos, pedidos) - .NET Framework 4.8
+  API\          NutriO.API (ASP.NET Core + Supabase) - roda em http://localhost:5016
+  App_Mobile\   Aplicativo Flutter (abrir a pasta no Android Studio / VS Code)
+
+Para rodar tudo junto no Visual Studio:
+  Clique com o botao direito na Solucao > "Configurar Projetos de Inicializacao"
+  > "Varios projetos de inicializacao" > marque "Iniciar" na API e no WinForms.
+  (A API precisa estar ligada para o WinForms carregar clientes, produtos e pedidos.)
+
+Obs.: as pastas bin, obj e build nao foram copiadas. Elas sao geradas
+automaticamente na primeira vez que voce compila.
+  App_Mobile: rode "flutter pub get" antes de executar.
