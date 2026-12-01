@@ -1,0 +1,60 @@
+C:\Users\vv291\AppData\Local\Temp\claude\96797cca320c41b8\c9e912c1-7ab3-4674-850a-1c12651c2582\scratchpad\b2\appsettings.Development.json
+C:\Users\vv291\AppData\Local\Temp\claude\96797cca320c41b8\c9e912c1-7ab3-4674-850a-1c12651c2582\scratchpad\b2\appsettings.json
+C:\Users\vv291\AppData\Local\Temp\claude\96797cca320c41b8\c9e912c1-7ab3-4674-850a-1c12651c2582\scratchpad\b2\NutriO.API.staticwebassets.endpoints.json
+C:\Users\vv291\AppData\Local\Temp\claude\96797cca320c41b8\c9e912c1-7ab3-4674-850a-1c12651c2582\scratchpad\b2\NutriO.API.exe
+C:\Users\vv291\AppData\Local\Temp\claude\96797cca320c41b8\c9e912c1-7ab3-4674-850a-1c12651c2582\scratchpad\b2\NutriO.API.deps.json
+C:\Users\vv291\AppData\Local\Temp\claude\96797cca320c41b8\c9e912c1-7ab3-4674-850a-1c12651c2582\scratchpad\b2\NutriO.API.runtimeconfig.json
+C:\Users\vv291\AppData\Local\Temp\claude\96797cca320c41b8\c9e912c1-7ab3-4674-850a-1c12651c2582\scratchpad\b2\NutriO.API.dll
+C:\Users\vv291\AppData\Local\Temp\claude\96797cca320c41b8\c9e912c1-7ab3-4674-850a-1c12651c2582\scratchpad\b2\NutriO.API.pdb
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\NutriO.API.csproj.AssemblyReference.cache
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\NutriO.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\NutriO.API.AssemblyInfoInputs.cache
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\NutriO.API.AssemblyInfo.cs
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\NutriO.API.csproj.CoreCompileInputs.cache
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\NutriO.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\NutriO.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\scopedcss\bundle\NutriO.API.styles.css
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\NutriO.API.csproj.Up2Date
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\NutriO.API.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\refint\NutriO.API.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\NutriO.API.pdb
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\NutriO.API.genruntimeconfig.cache
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\ref\NutriO.API.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\appsettings.json
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\NutriO.API.staticwebassets.endpoints.json
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\NutriO.API.exe
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\NutriO.API.deps.json
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\NutriO.API.runtimeconfig.json
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\NutriO.API.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\NutriO.API.pdb
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\Supabase.Functions.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\Supabase.Gotrue.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\MimeMapping.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\Supabase.Postgrest.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\Supabase.Realtime.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\Supabase.Core.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\Supabase.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\Supabase.Storage.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\System.Reactive.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\bin\Debug\net8.0\Websocket.Client.dll
+C:\Users\vv291\Tudo\Desktop\PIM IV\Codigo\API\NutriO.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
